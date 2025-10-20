@@ -1,0 +1,2 @@
+{"__type":"$$EventMessage","id":"4b0488a9-3f39-476c-94a0-fc18a9b545a5","ts":"2025-10-19T23:09:00.929-03:00","eventName":"n8n.worker.started","message":"n8n.worker.started","payload":{"workerId":"worker-b963070607f8"}}
+{"__type":"$$EventMessageConfirm","confirm":"4b0488a9-3f39-476c-94a0-fc18a9b545a5","ts":"2025-10-19T23:09:00.930-03:00","source":{"id":"0","name":"eventBus"}}
