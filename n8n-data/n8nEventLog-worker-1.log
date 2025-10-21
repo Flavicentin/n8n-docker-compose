@@ -1,2 +1,2 @@
-{"__type":"$$EventMessage","id":"c818f512-993d-408c-8f41-abe5ba866908","ts":"2025-10-19T23:09:31.797-03:00","eventName":"n8n.worker.started","message":"n8n.worker.started","payload":{"workerId":"worker-3e0dbf220fa0"}}
-{"__type":"$$EventMessageConfirm","confirm":"c818f512-993d-408c-8f41-abe5ba866908","ts":"2025-10-19T23:09:31.803-03:00","source":{"id":"0","name":"eventBus"}}
+{"__type":"$$EventMessage","id":"a97ebc80-2dd8-4d3b-a4af-304a83acd430","ts":"2025-10-20T22:28:14.120-03:00","eventName":"n8n.worker.started","message":"n8n.worker.started","payload":{"workerId":"worker-00fd72c9b304"}}
+{"__type":"$$EventMessageConfirm","confirm":"a97ebc80-2dd8-4d3b-a4af-304a83acd430","ts":"2025-10-20T22:28:14.121-03:00","source":{"id":"0","name":"eventBus"}}
